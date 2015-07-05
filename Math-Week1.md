@@ -23,7 +23,9 @@ c) What is the probability that a student chosen at random misses at least one d
 **P(≥1) = 25 + 15 + 28 = 68%**
 
 d) If a parent has two kids at a DeKalb County elementary school, what is the probability that neither kid will miss any school? Note any assumption you must make to answer this question.
+
 P(0-k1 & k2) = P(0-k1) X P(0-k2) = .322 = 0.1024
+
 **P(0-k1&k2) = 10.24%, if I assume they are independent events
 
 e) If a parent has two kids at a DeKalb County elementary school, what is the probability that that both kids will miss some school, i.e. at least one day? Note any assumption you make.
