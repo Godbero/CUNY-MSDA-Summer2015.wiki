@@ -30,11 +30,13 @@ P(0-k1 & k2) = P(0-k1) X P(0-k2) = .322 X .322 = 0.1024
 
 e) If a parent has two kids at a DeKalb County elementary school, what is the probability that that both kids will miss some school, i.e. at least one day? Note any assumption you make.
 
-**68%, if I assume they are independent events**
+P(≥1-k1 & k2) = P(≥1-k1) X P(≥1-k2) = .682 X .682 = 0.4624
+
+**P(≥1-k1 & k2) = 46.24%, if I assume they are independent events**
 
 f) If you made an assumption in part (d) or (e), do you think it was reasonable? If you didn't make any assumptions, double check your earlier answers.
 
-**Not the most reasonable assumption, because child behavior is suppose to be influenced by friends and family making these events more likely dependent. If my brother doesn’t miss, I’m probably more likely not to miss. However, these data may reflect that bias. In other words 32% of the families are families that don’t miss school. This is my problem with probability. I can easily argue myself in a circle.**
+**Not the most reasonable assumption, because child behavior is suppose to be influenced by friends and family making these events more likely dependent. If my brother doesn’t miss, I’m probably more likely not to miss.**
 
 ### 2.14 Weight and health coverage, Part I. The Behavioral Risk Factor Surveillance System (BRFSS) is an annual telephone survey designed to identify risk factors in the adult population and report emerging health trends. The following table summarizes two variables for the respondents: weight status using body mass index (BMI) and health coverage, which describes whether each respondent had health insurance.
 
